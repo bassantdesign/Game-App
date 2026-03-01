@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game App</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+   
+   <section class="games">
+      <!-- START HEADER SECTION -->
+      <header>
+         <img src="./images/wraper.png" class="w-100" alt="game photo">
+      </header>
+      <!-- END HEADER SECTION -->
+      
+      <!-- START NAVBAR SECTION -->
+      <nav class="navbar navbar-expand-lg nav-bg position-sticky top-0 z-3">
+         <div class="container">
+            <h5 class="navbar-brand mb-0 text-uppercase text-white">
+               <img src="./images/logo-sm.png" alt="logo photo" style="max-width: 40px" /> GAME REVIEWS
+            </h5>
+            <button
+               class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+               <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse small navbar-collapse" id="navbarSupportedContent">
+               <ul class="navbar-nav ms-auto mb-2 mb-lg-0 menu">
+                  <li class="nav-item">
+                     <a role="button" class="nav-link active text-uppercase" aria-current="page" data-category="mmorpg">mmorpg</a>
+                  </li>
+                  <li class="nav-item">
+                     <a role="button" class="nav-link text-uppercase" data-category="shooter">shooter</a>
+                  </li>
+                  <li class="nav-item">
+                     <a role="button" class="nav-link text-uppercase" data-category="sailing">sailing</a>
+                  </li>
+                  <li class="nav-item">
+                     <a role="button" class="nav-link text-uppercase" data-category="permadeath">permadeath</a>
+                  </li>
+                  <li class="nav-item">
+                     <a role="button" class="nav-link text-uppercase" data-category="superhero">superhero</a>
+                  </li>
+                  <li class="nav-item">
+                     <a role="button" class="nav-link text-uppercase" data-category="pixel">pixel</a>
+                  </li>
+               </ul>
+            </div>
+         </div>
+      </nav>
+      <!-- END NAVBAR SECTION -->
+
+      <section class="container my-3 home">
+         <div class="position-relative">
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-4 g-4" id="gameData"></div>
+
+            <div class="loading d-none">
+               <span class="loader"></span>
+            </div>
+         </div>
+      </section>
+
+   </section>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+    
+</body>
+</html>
